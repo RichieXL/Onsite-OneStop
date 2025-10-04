@@ -1,0 +1,54 @@
+﻿@page
+@model Onsite_OneStop.Pages.Inquiries.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Inquiry[0].ProjectType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Inquiry[0].EstimatedDuration)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Inquiry[0].Bugdet)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Inquiry[0].Description)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Inquiry) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProjectType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EstimatedDuration)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Bugdet)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Description)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

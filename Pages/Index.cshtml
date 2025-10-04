@@ -1,0 +1,161 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "OnSite OneStop — Design. Build. Inspire."; // Set the page title
+}
+<canvas id="bgCanvas"></canvas>
+
+<header id="home" class="hero">
+    <div class="container text-center">
+        <span class="badge rounded-pill px-3 py-2 mb-3">Sustainable • Minimal • Timeless</span>
+        <h1 class="mb-3">Design. Build. Inspire.</h1>
+        <p class="lead mx-auto mb-4">
+            We craft human-centered spaces that fuse form and function. From concept to construction,
+            our team delivers end-to-end architectural solutions.
+        </p>
+        <div class="d-flex gap-3 justify-content-center">
+            <a href="#portfolio" class="btn btn-light">View Projects</a>
+        </div>
+    </div>
+</header>
+
+<section class="pillars py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card p-4 h-100">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-rulers me-2"></i><h5 class="mb-0">Design Expertise</h5>
+                    </div>
+                    <p class="mb-0">Award-winning architects delivering bespoke, context-aware designs.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 h-100">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-sliders me-2"></i><h5 class="mb-0">Full Customization</h5>
+                    </div>
+                    <p class="mb-0">A configurable process tailored to scope, budget, and style.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4 h-100">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-recycle me-2"></i><h5 class="mb-0">Sustainable Practices</h5>
+                    </div>
+                    <p class="mb-0">Materials and methods that minimize impact and maximize durability.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <h2 class="section-title mb-3">About Us</h2>
+                <p class="section-sub">
+                    We are an interdisciplinary studio blending architecture, interiors, and urban design.
+                    Our philosophy is simple: clarity of structure, honesty of materials, generosity of space.
+                </p>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>20+ years of combined practice</li>
+                    <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>LEED-accredited professionals</li>
+                    <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>End-to-end delivery</li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <img class="img-fluid rounded" alt="Studio"
+                     src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?q=80&w=1600&auto=format&fit=crop">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="portfolio" class="py-5">
+    <div class="container">
+        <div class="text-center mb-4">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-sub mx-auto">Filter by type to explore our work.</p>
+        </div>
+        <div class="text-center filter-btns mb-3">
+            <button class="btn btn-sm btn-dark" data-filter="*">All</button>
+            <button class="btn btn-sm btn-outline-dark" data-filter="residential">Residential</button>
+            <button class="btn btn-sm btn-outline-dark" data-filter="commercial">Commercial</button>
+            <button class="btn btn-sm btn-outline-dark" data-filter="interior">Interiors</button>
+            <button class="btn btn-sm btn-outline-dark" data-filter="concept">3D/Concepts</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+            <a href="#" class="portfolio-item" data-tags="residential">
+                <img alt="Project A" src="https://picsum.photos/seed/a1/800/600">
+                <div class="overlay"><div><h6 class="mb-1">Hill House</h6><small>Residential</small></div></div>
+            </a>
+            <a href="#" class="portfolio-item" data-tags="commercial">
+                <img alt="Project B" src="https://picsum.photos/seed/a2/800/600">
+                <div class="overlay"><div><h6 class="mb-1">Atrium HQ</h6><small>Commercial</small></div></div>
+            </a>
+            <a href="#" class="portfolio-item" data-tags="interior">
+                <img alt="Project C" src="https://picsum.photos/seed/a3/800/600">
+                <div class="overlay"><div><h6 class="mb-1">Light Loft</h6><small>Interior</small></div></div>
+            </a>
+            <a href="#" class="portfolio-item" data-tags="concept">
+                <img alt="Project D" src="https://picsum.photos/seed/a4/800/600">
+                <div class="overlay"><div><h6 class="mb-1">Timber Grid</h6><small>3D Concept</small></div></div>
+            </a>
+            <a href="#" class="portfolio-item" data-tags="commercial interior">
+                <img alt="Project E" src="https://picsum.photos/seed/a5/800/600">
+                <div class="overlay"><div><h6 class="mb-1">Café Vitrine</h6><small>Commercial • Interior</small></div></div>
+            </a>
+            <a href="#" class="portfolio-item" data-tags="residential concept">
+                <img alt="Project F" src="https://picsum.photos/seed/a6/800/600">
+                <div class="overlay"><div><h6 class="mb-1">Courtyard Core</h6><small>Residential • 3D</small></div></div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="blog" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-4">
+            <h2 class="section-title">Insights</h2>
+            <p class="section-sub mx-auto">Trends, materials, sustainability, and project tips.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <article class="blog-card rounded overflow-hidden">
+                    <img alt="Post 1" src="https://picsum.photos/seed/b1/800/450">
+                    <div class="p-3">
+                        <h5>Daylighting Strategies for Homes</h5>
+                        <p class="mb-2 text-secondary">Clerestories, light shelves, and glazing ratios.</p>
+                        <a class="link-primary" href="#">Read more</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-4">
+                <article class="blog-card rounded overflow-hidden">
+                    <img alt="Post 2" src="https://picsum.photos/seed/b2/800/450">
+                    <div class="p-3">
+                        <h5>Choosing Durable Materials</h5>
+                        <p class="mb-2 text-secondary">Stone, timber, recycled composites in context.</p>
+                        <a class="link-primary" href="#">Read more</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-4">
+                <article class="blog-card rounded overflow-hidden">
+                    <img alt="Post 3" src="https://picsum.photos/seed/b3/800/450">
+                    <div class="p-3">
+                        <h5>Net-Zero for Small Buildings</h5>
+                        <p class="mb-2 text-secondary">Envelope, HVAC, and PV sizing basics.</p>
+                        <a class="link-primary" href="#">Read more</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+</footer>
